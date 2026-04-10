@@ -1,0 +1,1 @@
+The promp is       Fix the bugs in this HTML/CSS pricing card (typos, layout issues, responsiveness). Then refactor it into a reusable JavaScript component function like createCard(title, price, features) and improve the UI with better spacing, hover effects, and structure.
